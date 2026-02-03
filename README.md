@@ -2,9 +2,9 @@
 
 An automated reconciliation engine that processes daily trade records, matching internal transactions against external clearing house data.
 
-![Java](https://img.shields.io/badge/Java-17-orange)
+![Java](https://img.shields.io/badge/Java-25-orange)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.2-green)
-![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-4.1.1-black)
+![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-4.1.0-black)
 ![MongoDB](https://img.shields.io/badge/MongoDB-7.0-green)
 
 ## 📋 Overview
@@ -35,7 +35,7 @@ Built to reduce manual reconciliation effort.
 ## 🛠️ Tech Stack
 
 **Backend:**
-- Java 17
+- Java 25
 - Spring Boot 3.2
 - Spring Data MongoDB
 - Spring Kafka
