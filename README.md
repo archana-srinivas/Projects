@@ -1,4 +1,4 @@
-# 🏦 Real-Time Trade Reconciliation System
+# 🏦 Trade Reconciliation System
 
 An automated reconciliation engine that processes daily trade records, matching internal transactions against external clearing house data.
 
